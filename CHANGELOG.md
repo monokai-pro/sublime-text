@@ -1,5 +1,9 @@
 # Monokai Pro for Sublime Text Changelog
 
+## 2.3.1 (26-12-03)
+
+- [fix] internal fixes
+
 ## 2.3.0 (26-11-11)
 
 - [new] file-based icons are defined via the new sublime-file-icons syntax
